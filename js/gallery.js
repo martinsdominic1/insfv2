@@ -60,7 +60,7 @@ async function loadGallery(gridId, folderId, label, assumedCount = 0) {
     const files = data.files || [];
 
     if (files.length === 0) {
-      grid.innerHTML = `<div class="gallery-empty">No ${label} uploaded yet. Once one is emailed in, it will appear here automatically.</div>`;
+      grid.innerHTML = `<div class="gallery-empty">No ${label} currently uploaded.</div>`;
       return;
     }
 
